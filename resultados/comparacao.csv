@@ -1,0 +1,61 @@
+entregas,repeticao,algoritmo,lucro,tempo_ms,estados
+3,0,A*,58,0.1076,5
+3,0,Simulated Annealing,58,11.1369,6004
+3,1,A*,27,0.0761,4
+3,1,Simulated Annealing,27,10.9528,6004
+3,2,A*,39,0.0615,4
+3,2,Simulated Annealing,39,10.7889,6004
+3,3,A*,30,0.0795,4
+3,3,Simulated Annealing,30,10.1416,6004
+3,4,A*,36,0.0551,4
+3,4,Simulated Annealing,36,10.9073,6004
+6,0,A*,60,0.1052,11
+6,0,Simulated Annealing,60,12.6362,6004
+6,1,A*,71,0.1144,12
+6,1,Simulated Annealing,71,13.8036,6004
+6,2,A*,83,0.1573,14
+6,2,Simulated Annealing,83,24.1272,6004
+6,3,A*,32,0.1605,7
+6,3,Simulated Annealing,32,18.6654,6004
+6,4,A*,60,0.1517,10
+6,4,Simulated Annealing,60,12.6888,6004
+10,0,A*,62,0.1381,15
+10,0,Simulated Annealing,62,14.4384,6004
+10,1,A*,81,0.1549,20
+10,1,Simulated Annealing,81,12.8868,6004
+10,2,A*,101,0.1838,25
+10,2,Simulated Annealing,101,13.3532,6004
+10,3,A*,71,0.1733,23
+10,3,Simulated Annealing,71,12.8155,6004
+10,4,A*,94,0.148,25
+10,4,Simulated Annealing,94,13.4327,6004
+15,0,A*,105,0.3869,80
+15,0,Simulated Annealing,105,14.617,6004
+15,1,A*,106,0.4584,74
+15,1,Simulated Annealing,106,14.1456,6004
+15,2,A*,135,0.2657,59
+15,2,Simulated Annealing,135,16.215,6004
+15,3,A*,151,0.3576,66
+15,3,Simulated Annealing,151,15.9054,6004
+15,4,A*,108,0.2191,36
+15,4,Simulated Annealing,108,15.7994,6004
+25,0,A*,177,1.0653,222
+25,0,Simulated Annealing,177,20.7656,6004
+25,1,A*,196,0.7533,173
+25,1,Simulated Annealing,196,20.3745,6004
+25,2,A*,218,0.9144,199
+25,2,Simulated Annealing,218,21.31,6004
+25,3,A*,242,0.6935,160
+25,3,Simulated Annealing,242,24.1984,6004
+25,4,A*,216,1.0441,200
+25,4,Simulated Annealing,216,19.6736,6004
+40,0,A*,261,3.3699,487
+40,0,Simulated Annealing,261,27.008,6004
+40,1,A*,307,2.4962,568
+40,1,Simulated Annealing,307,26.6367,6004
+40,2,A*,204,3.1224,580
+40,2,Simulated Annealing,204,26.3997,6004
+40,3,A*,282,1.9996,419
+40,3,Simulated Annealing,278,27.6174,6004
+40,4,A*,316,2.2081,445
+40,4,Simulated Annealing,316,28.3176,6004

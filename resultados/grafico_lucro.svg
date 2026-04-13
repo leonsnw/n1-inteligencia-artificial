@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<rect width="100%" height="100%" fill="#f7f7f2"/>
+<text x="490.0" y="34" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700">Lucro medio obtido por quantidade de entregas</text>
+<text x="22" y="260.0" transform="rotate(-90 22 260.0)" text-anchor="middle" font-family="Arial" font-size="14">bonus</text>
+<line x1="72" y1="428" x2="948" y2="428" stroke="#222" stroke-width="1"/>
+<line x1="72" y1="72" x2="72" y2="428" stroke="#222" stroke-width="1"/>
+<line x1="72" y1="428.00" x2="948" y2="428.00" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62" y="432.00" text-anchor="end" font-family="Arial" font-size="12">0.0</text>
+<line x1="72" y1="356.80" x2="948" y2="356.80" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62" y="360.80" text-anchor="end" font-family="Arial" font-size="12">54.8</text>
+<line x1="72" y1="285.60" x2="948" y2="285.60" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62" y="289.60" text-anchor="end" font-family="Arial" font-size="12">109.6</text>
+<line x1="72" y1="214.40" x2="948" y2="214.40" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62" y="218.40" text-anchor="end" font-family="Arial" font-size="12">164.4</text>
+<line x1="72" y1="143.20" x2="948" y2="143.20" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62" y="147.20" text-anchor="end" font-family="Arial" font-size="12">219.2</text>
+<line x1="72" y1="72.00" x2="948" y2="72.00" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62" y="76.00" text-anchor="end" font-family="Arial" font-size="12">274.0</text>
+<text x="145.00" y="472" text-anchor="middle" font-family="Arial" font-size="13">3</text>
+<rect x="104.50" y="378.63" width="36.50" height="49.37" fill="#1b998b" rx="4"/>
+<text x="122.75" y="372.63" text-anchor="middle" font-family="Arial" font-size="11">38.0</text>
+<rect x="149.00" y="378.63" width="36.50" height="49.37" fill="#e84855" rx="4"/>
+<text x="167.25" y="372.63" text-anchor="middle" font-family="Arial" font-size="11">38.0</text>
+<text x="291.00" y="472" text-anchor="middle" font-family="Arial" font-size="13">6</text>
+<rect x="250.50" y="348.48" width="36.50" height="79.52" fill="#1b998b" rx="4"/>
+<text x="268.75" y="342.48" text-anchor="middle" font-family="Arial" font-size="11">61.2</text>
+<rect x="295.00" y="348.48" width="36.50" height="79.52" fill="#e84855" rx="4"/>
+<text x="313.25" y="342.48" text-anchor="middle" font-family="Arial" font-size="11">61.2</text>
+<text x="437.00" y="472" text-anchor="middle" font-family="Arial" font-size="13">10</text>
+<rect x="396.50" y="321.72" width="36.50" height="106.28" fill="#1b998b" rx="4"/>
+<text x="414.75" y="315.72" text-anchor="middle" font-family="Arial" font-size="11">81.8</text>
+<rect x="441.00" y="321.72" width="36.50" height="106.28" fill="#e84855" rx="4"/>
+<text x="459.25" y="315.72" text-anchor="middle" font-family="Arial" font-size="11">81.8</text>
+<text x="583.00" y="472" text-anchor="middle" font-family="Arial" font-size="13">15</text>
+<rect x="542.50" y="270.79" width="36.50" height="157.21" fill="#1b998b" rx="4"/>
+<text x="560.75" y="264.79" text-anchor="middle" font-family="Arial" font-size="11">121.0</text>
+<rect x="587.00" y="270.79" width="36.50" height="157.21" fill="#e84855" rx="4"/>
+<text x="605.25" y="264.79" text-anchor="middle" font-family="Arial" font-size="11">121.0</text>
+<text x="729.00" y="472" text-anchor="middle" font-family="Arial" font-size="13">25</text>
+<rect x="688.50" y="155.41" width="36.50" height="272.59" fill="#1b998b" rx="4"/>
+<text x="706.75" y="149.41" text-anchor="middle" font-family="Arial" font-size="11">209.8</text>
+<rect x="733.00" y="155.41" width="36.50" height="272.59" fill="#e84855" rx="4"/>
+<text x="751.25" y="149.41" text-anchor="middle" font-family="Arial" font-size="11">209.8</text>
+<text x="875.00" y="472" text-anchor="middle" font-family="Arial" font-size="13">40</text>
+<rect x="834.50" y="72.00" width="36.50" height="356.00" fill="#1b998b" rx="4"/>
+<text x="852.75" y="66.00" text-anchor="middle" font-family="Arial" font-size="11">274.0</text>
+<rect x="879.00" y="73.04" width="36.50" height="354.96" fill="#e84855" rx="4"/>
+<text x="897.25" y="67.04" text-anchor="middle" font-family="Arial" font-size="11">273.2</text>
+<rect x="72" y="480" width="14" height="14" fill="#1b998b" rx="3"/>
+<text x="94" y="492" font-family="Arial" font-size="13">A*</text>
+<rect x="282" y="480" width="14" height="14" fill="#e84855" rx="3"/>
+<text x="304" y="492" font-family="Arial" font-size="13">Simulated Annealing</text>
+<text x="490.0" y="506" text-anchor="middle" font-family="Arial" font-size="12">Quantidade de entregas</text>
+</svg>
